@@ -1,0 +1,3 @@
+é agregação (e tem umas associações simples?),
+pq o perfil tem partes (usuario, filmes e series) mas se o perfil for deletado, tudo ainda vai existir.
+Ou seja, eles são indepentes um do outro, mas tbm são partes de um "todo". O New fica na criação de um novo perfil.
